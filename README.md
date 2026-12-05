@@ -89,16 +89,18 @@
 <!-- SECOND ROW -->
 <tr>
 <td width="50%">
-<h3 align="center">Project 3 Name</h3>
+<h3 align="center">Combinatorial Optimization & Metaheuristics</h3>
 <div align="center">
-<a href="REPOSITORY_URL" target="_blank">
-  <img src="IMAGE_URL" width="400" alt="Project 3 Name">
+<a href="https://github.com/daviddiazlopez/combinatorial-optimization" target="_blank">
+<img src="https://raw.githubusercontent.com/daviddiazlopez/combinatorial-optimization/main/images/tsp_cover.png" width="400" alt="Combinatorial Optimization">
 </a>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white">
 </p>
-<p>This project implements a <strong>BRIEF PROJECT DESCRIPTION</strong>. <br><br>It was developed as part of the <strong>COURSE NAME</strong> course assignment.</p>
+<p>Implementation and experimental evaluation of four <strong>metaheuristic optimization algorithms</strong> for solving the Travelling Salesman Problem (TSP): Simulated Annealing, Tabu Search, Genetic Algorithms and Ant Colony Systems. <br><br>Developed as part of the <strong>Intelligent Systems</strong> course.</p>
 </div>
 </td>
 
@@ -118,13 +120,6 @@
 </tr>
 
 </table>
-
-## 📂 Selected Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Parque Gallaecia](https://github.com/daviddiazlopez/ParqueGallaecia) | Database-driven application for amusement park management. | Java, SQL |
-| [Go Lexical Analyzer](https://github.com/daviddiazlopez/Go-Lexical-Analyzer) | Lexical analyzer for a subset of the Go programming language. | C |
 
 ## 📫 Get in Touch
 
