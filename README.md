@@ -57,7 +57,6 @@
 ![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=flat&logo=pycharm&logoColor=black)
 
 ## 📂 Selected Projects
-
 <table>
 <tr>
 <td width="50%">
@@ -65,8 +64,8 @@
 <div align="center">
 <a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
 <p>
-<img src="https://camo.githubusercontent.com/a73109b04734b0adb5596090c93c0240b5a916dac6667be2fe41177ce8cfe470/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6a6176612d2532334544384230302e7376673f7374796c653d666c6174266c6f676f3d6f70656e6a646b266c6f676f436f6c6f723d7768697465">
-<img src="https://camo.githubusercontent.com/0e07b77861d08adcf9f80d43f0ae2d4ff1bc47989639ebde4f6fa61cdd3c1af0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6d7973716c2d3434373941312e7376673f7374796c653d666c6174266c6f676f3d6d7973716c266c6f676f436f6c6f723d7768697465">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 <p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course assignment.</p>
 </div>                                                                             
@@ -84,6 +83,42 @@
 <p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course assignment.</p>
 </div>
 </td>
+
+</tr>
+
+<!-- SECOND ROW -->
+<tr>
+<td width="50%">
+<h3 align="center">Project 3 Name</h3>
+<div align="center">
+<a href="REPOSITORY_URL" target="_blank">
+  <img src="IMAGE_URL" width="400" alt="Project 3 Name">
+</a>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
+</p>
+<p>This project implements a <strong>BRIEF PROJECT DESCRIPTION</strong>. <br><br>It was developed as part of the <strong>COURSE NAME</strong> course assignment.</p>
+</div>
+</td>
+
+<td width="50%">
+<h3 align="center">Project 4 Name</h3>
+<div align="center">
+<a href="REPOSITORY_URL" target="_blank">
+  <img src="IMAGE_URL" width="400" alt="Project 4 Name">
+</a>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+</p>
+<p>This project implements a <strong>BRIEF PROJECT DESCRIPTION</strong>. <br><br>It was developed as part of the <strong>COURSE NAME</strong> course assignment.</p>
+</div>
+</td>
+</tr>
+
+</table>
+
 ## 📂 Selected Projects
 
 | Project | Description | Technologies |
