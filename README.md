@@ -56,7 +56,44 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=flat&logo=pycharm&logoColor=black)
 
+## 📂 Selected Projects
 
+<table>
+
+<!-- First row -->
+<tr>
+<td width="50%">
+  <!-- Project 1 -->
+</td>
+
+<td width="50%">
+  <!-- Project 2 -->
+</td>
+</tr>
+
+<!-- Second row -->
+<tr>
+<td width="50%">
+  <!-- Project 3 -->
+</td>
+
+<td width="50%">
+  <!-- Project 4 -->
+</td>
+</tr>
+
+<!-- Third row -->
+<tr>
+<td width="50%">
+  <!-- Project 5 -->
+</td>
+
+<td width="50%">
+  <!-- Project 6 -->
+</td>
+</tr>
+
+</table>
 ## 📂 Selected Projects
 
 | Project | Description | Technologies |
