@@ -81,8 +81,6 @@
 <a href="https://github.com/daviddiazlopez/retail-data-warehouse" target="_blank">
   <img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.png" width="400" alt="Pentaho ETL Pipeline">
 </a>
-<img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.webp" width="400" alt="Retail Data Warehouse ETL Pipeline">
-</a>
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat">
