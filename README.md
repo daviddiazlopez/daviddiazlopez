@@ -105,16 +105,18 @@
 </td>
 
 <td width="50%">
-<h3 align="center">Project 4 Name</h3>
+<h3 align="center">Retail Data Warehouse & Business Intelligence</h3>
 <div align="center">
-<a href="REPOSITORY_URL" target="_blank">
-  <img src="IMAGE_URL" width="400" alt="Project 4 Name">
+<a href="https://github.com/daviddiazlopez/retail-data-warehouse" target="_blank">
+<img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.webp" width="400" alt="Retail Data Warehouse ETL Pipeline">
 </a>
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat">
+<img src="https://img.shields.io/badge/Pentaho-005571?style=flat">
+<img src="https://img.shields.io/badge/OLAP-3498DB?style=flat">
 </p>
-<p>This project implements a <strong>BRIEF PROJECT DESCRIPTION</strong>. <br><br>It was developed as part of the <strong>COURSE NAME</strong> course assignment.</p>
+<p>This project implements an <strong>end-to-end retail data warehouse</strong>, including dimensional modelling, ETL pipelines, data integration and multidimensional OLAP analytics. <br><br>It was developed as part of the <strong>Data Warehousing & Data Mining</strong> course assignment.</p>
 </div>
 </td>
 </tr>
