@@ -60,35 +60,6 @@
 <table>
 <tr>
 <td width="50%">
-<h3 align="center">Parque Gallaecia</h3>
-<div align="center">
-<a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
-</p>
-<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course.</p>
-</div>                                                                             
-</td>
-  
-<td width="50%">
-<h3 align="center">Go Lexical Analyzer (C)</h3>
-<div align="center">
-<a href="https://github.com/daviddiazlopez/Go-Lexical-Analyzer" target="_blank">
-  <img src="https://raw.githubusercontent.com/daviddiazlopez/Go-Lexical-Analyzer/main/images/lexical_analyzer.png" width="400" alt="Go Lexical Analyzer image">
-</a>
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white">
-</p>
-<p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course.</p>
-</div>
-</td>
-
-</tr>
-
-<!-- SECOND ROW -->
-<tr>
-<td width="50%">
 <h3 align="center">Combinatorial Optimization & Metaheuristics</h3>
 <div align="center">
 <a href="https://github.com/daviddiazlopez/combinatorial-optimization" target="_blank">
@@ -119,6 +90,35 @@
 <img src="https://img.shields.io/badge/OLAP-3498DB?style=flat">
 </p>
 <p>This project implements an <strong>end-to-end retail data warehouse</strong>, including dimensional modelling, ETL pipelines, data integration and multidimensional OLAP analytics. <br><br>It was developed as part of the <strong>Data Warehousing & Data Mining</strong> course assignment.</p>
+</div>
+</td>
+
+</tr>
+
+<!-- SECOND ROW -->
+<tr>
+<td width="50%">
+<h3 align="center">Parque Gallaecia</h3>
+<div align="center">
+<a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course.</p>
+</div>                                                                             
+</td>
+  
+<td width="50%">
+<h3 align="center">Go Lexical Analyzer (C)</h3>
+<div align="center">
+<a href="https://github.com/daviddiazlopez/Go-Lexical-Analyzer" target="_blank">
+  <img src="https://raw.githubusercontent.com/daviddiazlopez/Go-Lexical-Analyzer/main/images/lexical_analyzer.png" width="400" alt="Go Lexical Analyzer image">
+</a>
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white">
+</p>
+<p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course.</p>
 </div>
 </td>
 </tr>
