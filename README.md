@@ -108,7 +108,7 @@
 <h3 align="center">Retail Data Warehouse & Business Intelligence</h3>
 <div align="center">
 <a href="https://github.com/daviddiazlopez/retail-data-warehouse" target="_blank">
-  <img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.webp" width="400" alt="Pentaho ETL Pipeline">
+  <img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.png" width="400" alt="Pentaho ETL Pipeline">
 </a>
 <img src="https://raw.githubusercontent.com/daviddiazlopez/retail-data-warehouse/main/images/dimensions_etl.webp" width="400" alt="Retail Data Warehouse ETL Pipeline">
 </a>
