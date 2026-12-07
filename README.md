@@ -96,7 +96,7 @@
 <!-- SECOND ROW -->
 <tr>
 <td width="50%">
-<h3 align="center">Parque Gallaecia</h3>
+<h3 align="center">Gallaecia Amusement Park</h3>
 <div align="center">
 <a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
 <p>
