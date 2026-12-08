@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm David Díaz López 👋</h1>
 
 <p align="center">
-  <strong>MSc Computer Science Student | AI & Machine Learning | Software Development</strong>
+  <strong>MSc Computer Science Student | AI & Machine Learning | Data Engineering | Software Development</strong>
 </p>
 
 <p align="center">
