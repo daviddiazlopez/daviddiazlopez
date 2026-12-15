@@ -96,16 +96,21 @@
 <!-- SECOND ROW -->
 <tr>
 <td width="50%">
-<h3 align="center">Gallaecia Amusement Park</h3>
+<h3 align="center">Machine Learning A — Coursework</h3>
 <div align="center">
-<a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
+<a href="https://github.com/daviddiazlopez/machine-learning-a" target="_blank">
+<img src="https://raw.githubusercontent.com/daviddiazlopez/machine-learning-a/main/assignment-07/images/pca_2d.png" width="400" alt="Machine Learning">
+</a>
 <p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
 </p>
-<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course.</p>
-</div>                                                                             
+<p>Implementation and experimental evaluation of <strong>supervised and unsupervised machine learning algorithms</strong>, including from-scratch implementations, data preprocessing, model selection, convolutional neural networks, clustering and dimensionality reduction. <br><br>Developed as part of the <strong>Machine Learning A</strong> course at UCPH.</p>
+</div>
 </td>
+
   
 <td width="50%">
 <h3 align="center">Go Lexical Analyzer (C)</h3>
@@ -118,6 +123,24 @@
 </p>
 <p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course.</p>
 </div>
+</td>
+</tr>
+
+<!-- THIRD ROW -->
+<tr>
+<td width="50%">
+<h3 align="center">Gallaecia Amusement Park</h3>
+<div align="center">
+<a href="https://github.com/daviddiazlopez/ParqueGallaecia" target="_blank"><img src="https://github.com/daviddiazlopez/ParqueGallaecia/blob/main/src/gui/logo_azul.png?raw=true" width="400" alt="Parque Gallaecia"></a>
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course.</p>
+</div>                                                                             
+</td>
+
+<td width="50%">
 </td>
 </tr>
 
