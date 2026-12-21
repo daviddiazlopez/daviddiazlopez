@@ -71,7 +71,7 @@
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white">
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white">
 </p>
-<p>Implementation and experimental evaluation of four <strong>metaheuristic optimization algorithms</strong> for solving the Travelling Salesman Problem (TSP): Simulated Annealing, Tabu Search, Genetic Algorithms and Ant Colony Systems. <br><br>Developed as part of the <strong>Intelligent Systems</strong> course.</p>
+<p>Implementation and experimental evaluation of four <strong>metaheuristic optimization algorithms</strong> for solving the Travelling Salesman Problem (TSP): Simulated Annealing, Tabu Search, Genetic Algorithms and Ant Colony Systems. <br><br>Developed as part of the <strong>Intelligent Systems</strong> course at USC.</p>
 </div>
 </td>
 
@@ -87,7 +87,7 @@
 <img src="https://img.shields.io/badge/Pentaho-005571?style=flat">
 <img src="https://img.shields.io/badge/OLAP-3498DB?style=flat">
 </p>
-<p>This project implements an <strong>end-to-end retail data warehouse</strong>, including dimensional modelling, ETL pipelines, data integration and multidimensional OLAP analytics. <br><br>It was developed as part of the <strong>Data Warehousing & Data Mining</strong> course assignment.</p>
+<p>This project implements an <strong>end-to-end retail data warehouse</strong>, including dimensional modelling, ETL pipelines, data integration and multidimensional OLAP analytics. <br><br>It was developed as part of the <strong>Data Warehousing & Data Mining</strong> course assignment at USC.</p>
 </div>
 </td>
 
@@ -121,7 +121,7 @@
 <p>
 <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white">
 </p>
-<p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course.</p>
+<p>This project implements a <strong>lexical analyzer in C</strong> for a subset of the Go programming language. <br><br>It was developed as part of the <strong>Compilers and Interpreters</strong> course at USC.</p>
 </div>
 </td>
 </tr>
@@ -136,7 +136,7 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
 </p>
-<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course.</p>
+<p>This project presents a <strong>Java application</strong> designed to work with a database for the management of an amusement park. <br><br>It was developed as part of the <strong>Databases II</strong> course at USC.</p>
 </div>                                                                             
 </td>
 
